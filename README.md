@@ -2,9 +2,7 @@
 
 <img width="100%" alt="Junior — desenvolvendo soluções com código" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1220,50:172554,100:2563EB&fontColor=FFFFFF&fontSize=43&fontAlignY=37&descSize=17&descAlignY=59&section=header" />
 
-### Olá, eu sou o Junior! 👋
-
-**Desenvolvedor em formação, curioso por natureza.**
+### Desenvolvedor em formação, curioso por natureza.
 
 Estudo na **FATEC** e gosto de explorar desenvolvimento de software, redes, Linux e segurança da informação.
 
